@@ -1,0 +1,14 @@
+# Large dataset files
+*.tar.gz
+*.npy
+nsynth-train.jsonwav/
+nsynth-test.jsonwav/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Temp files
+temp_*.wav
